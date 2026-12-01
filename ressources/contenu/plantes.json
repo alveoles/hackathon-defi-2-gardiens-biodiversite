@@ -1,0 +1,174 @@
+{
+  "_lisezmoi": "Contenu des 4 plantes pour le hackathon Flor La Rényon du 2 décembre 2026. Pas de nom scientifique. Pas d'usage dans l'app. Une valeur null = à vérifier : afficher un texte provisoire, ne rien inventer. aVerifier liste les champs non validés. reconnaitre = silhouette (une phrase, peut être null) + cles (les clés de Raymond, à afficher dans l'ordre, une carte par clé : titre, texte, et photo qui s'ouvre quand on touche la clé) + conclusion éventuelle.",
+  "bonsGestes": [
+    "Ne cueille rien dans la nature : observe et prends en photo.",
+    "Reste sur les sentiers pour ne pas abîmer le sous-bois.",
+    "Au jardin, plante des espèces indigènes ou endémiques."
+  ],
+  "plantes": [
+    {
+      "id": "bois-de-maman",
+      "nom": "Bois de maman",
+      "statut": "Endémique de La Réunion",
+      "uicn": "Préoccupation mineure",
+      "filtres": [
+        "Endémiques"
+      ],
+      "histoire": {
+        "cle": "Ce que la plante faisait",
+        "texte": "Une femme vient d'accoucher, les suites de couches ne s'évacuent pas, la fièvre monte. C'est la sage-femme marronne qui connaît l'arbre : sa tisane aide le corps à tout expulser, la fièvre tombe, le lait monte. Le nom garde la trace de ce que l'arbre faisait pour les femmes, et de celles qui savaient s'en servir.",
+        "hypothese": null,
+        "credit": "Raymond Lucas · entretien Lign7 Studio"
+      },
+      "ouLaVoir": "Forêt humide de basse et moyenne altitude.",
+      "reconnaitre": {
+        "silhouette": "Un petit arbre de 5 à 8 m, aux fruits rouges d'environ 17 mm.",
+        "cles": [
+          {
+            "titre": "Des nervures en peigne",
+            "texte": "Regarde la feuille : de toutes petites nervures partent du centre, serrées et bien parallèles, comme les dents d'un peigne.",
+            "photo": "ressources/photos/cles/bois-de-maman-1-nervures.jpg"
+          },
+          {
+            "titre": "Une feuille en pointe",
+            "texte": "Le bout de la feuille finit toujours en pointe.",
+            "photo": "ressources/photos/cles/bois-de-maman-2-pointe.jpg"
+          },
+          {
+            "titre": "Un bourgeon pointu",
+            "texte": "Au bout de la branche, un petit bourgeon pointu : c'est la prochaine feuille, encore fermée.",
+            "photo": "ressources/photos/cles/bois-de-maman-3-bourgeon.jpg"
+          },
+          {
+            "titre": "Du latex",
+            "texte": "Là où une feuille s'est détachée, la tige laisse couler un peu de latex, une sève qui ressemble à du lait.",
+            "photo": "ressources/photos/cles/bois-de-maman-4-latex.jpg"
+          }
+        ],
+        "conclusion": null,
+        "silhouettePhoto": null
+      },
+      "aVerifier": []
+    },
+    {
+      "id": "mafatambwa",
+      "nom": "Mafatambwa",
+      "statut": "Indigène",
+      "uicn": null,
+      "filtres": [
+        "Indigènes"
+      ],
+      "histoire": {
+        "cle": "Racine malgache",
+        "texte": "Le nom vient du malgache : maafati, danger mortel, et ambua, chien, en langue sakalava, celle de la côte d'où sont venus les esclaves. Les marrons écrasaient ses feuilles dans un morceau de viande et le déposaient à sept ou huit cents mètres de leur camp : les meutes lancées à leurs trousses n'en revenaient pas. « Si des Réunionnais d'origine malgache sont vivants aujourd'hui, c'est grâce à cette plante. »",
+        "hypothese": null,
+        "credit": "Raymond Lucas · entretien Lign7 Studio"
+      },
+      "ouLaVoir": null,
+      "reconnaitre": {
+        "silhouette": "Une liane : elle ne tient pas debout toute seule, elle s'accroche aux plantes d'à côté pour monter.",
+        "cles": [
+          {
+            "titre": "Une grande feuille en plusieurs morceaux",
+            "texte": "Ce qui ressemble à plein de petites feuilles, c'est en fait une seule grande feuille. Elle est découpée en petites feuilles rangées deux par deux, jusqu'à six paires, avec une dernière toute seule au bout.",
+            "photo": "ressources/photos/cles/mafatambwa-1-grande-feuille.jpg"
+          },
+          {
+            "titre": "Deux couleurs",
+            "texte": "Le dessus de la feuille est vert foncé. Retourne-la : le dessous est couleur rouille, d'un vert qui tire sur le jaune.",
+            "photo": "ressources/photos/cles/mafatambwa-2-deux-couleurs.jpg"
+          }
+        ],
+        "conclusion": null,
+        "silhouettePhoto": "ressources/photos/cles/mafatambwa-liane.jpg"
+      },
+      "aVerifier": [
+        "uicn",
+        "ouLaVoir"
+      ]
+    },
+    {
+      "id": "bois-d-osto",
+      "nom": "Bois d'osto",
+      "statut": "Endémique des Mascareignes (La Réunion et Maurice)",
+      "uicn": null,
+      "filtres": [
+        "Endémiques"
+      ],
+      "histoire": {
+        "cle": "Racine occitane",
+        "texte": "On croit entendre « hôpital ». C'est de l'occitan : austau, la petite case en bois. Les colons venus du Sud, qui ne parlaient pas français, envoyaient chercher ce bois-là pour bâtir, parce qu'il donnait une bonne charpente. Le nom d'une plante de La Réunion garde la trace d'une langue de l'Hexagone.",
+        "hypothese": null,
+        "credit": "Raymond Lucas · entretien Lign7 Studio"
+      },
+      "ouLaVoir": "Dans tous les types de forêt, jusque sur les coulées de lave.",
+      "reconnaitre": {
+        "silhouette": "Un arbuste ou un petit arbre, jusqu'à 10 m environ.",
+        "cles": [
+          {
+            "titre": "Les feuilles vont par trois",
+            "texte": "Regarde la tige : les feuilles partent toujours par trois, du même point. Une, deux, trois.",
+            "photo": "ressources/photos/cles/bois-d-osto-1-par-trois.jpg"
+          },
+          {
+            "titre": "De petits points sur la feuille",
+            "texte": "Regarde le dessus de la feuille : près de la nervure du centre, tu vois de petits points. Toutes les feuilles en ont. On les appelle des domaties.",
+            "photo": "ressources/photos/cles/bois-d-osto-2-domaties.jpg"
+          },
+          {
+            "titre": "Une petite languette entre les feuilles",
+            "texte": "Entre deux feuilles, collée contre la tige, il y a une petite languette pointue. On l'appelle une stipule.",
+            "photo": "ressources/photos/cles/bois-d-osto-3-stipules.jpg"
+          }
+        ],
+        "conclusion": "Avec ces trois clés, tu peux être sûr que c'est un bois d'osto.",
+        "silhouettePhoto": null
+      },
+      "aVerifier": [
+        "uicn"
+      ]
+    },
+    {
+      "id": "bois-de-judas",
+      "nom": "Bois de Judas",
+      "statut": "Endémique des Mascareignes (La Réunion et Maurice)",
+      "uicn": null,
+      "filtres": [
+        "Endémiques"
+      ],
+      "histoire": {
+        "cle": "Pire que Judas",
+        "texte": "Sous la colonie, on coupait le bois de fer de La Réunion pour l'envoyer en France : un bois très solide, payé aux colons qui l'abattaient. À force de couper, le bois de fer se fait rare, et avec lui le travail et l'argent. Alors les colons trouvent un autre arbre qui lui ressemble : il pousse aussi droit, et fraîchement coupé, on ne voit pas la différence. Ils le glissent dans les cargaisons. Mais la traversée dure plus d'un mois, le bois sèche, et sec, il ne ressemble plus du tout au bois de fer. À Bordeaux, au Havre, l'acheteur trie : ça c'est faux, ça c'est faux. Quand la nouvelle revient à La Réunion, la sentence tombe : « Vous m'avez trahi, vous êtes pires que Judas. » L'arbre a gardé le nom.",
+        "hypothese": null,
+        "credit": "Raymond Lucas · entretien Lign7 Studio"
+      },
+      "ouLaVoir": null,
+      "reconnaitre": {
+        "silhouette": null,
+        "cles": [
+          {
+            "titre": "Une nervure jaune",
+            "texte": "Retourne la feuille : dessous, la grande nervure du centre est jaune, bien visible sur le vert.",
+            "photo": "ressources/photos/cles/bois-de-judas-1-nervure-jaune.jpg"
+          },
+          {
+            "titre": "Une petite feuille seule au bout",
+            "texte": "La feuille est découpée en petites feuilles rangées deux par deux. La dernière, au bout, est toujours toute seule.",
+            "photo": "ressources/photos/cles/bois-de-judas-2-foliole-seule.jpg"
+          },
+          {
+            "titre": "Une feuille qui gratte",
+            "texte": "Touche la feuille : elle est rêche, elle gratte un peu la main.",
+            "photo": "ressources/photos/cles/bois-de-judas-3-feuille-reche.jpg"
+          }
+        ],
+        "conclusion": null,
+        "silhouettePhoto": null
+      },
+      "aVerifier": [
+        "uicn",
+        "ouLaVoir"
+      ]
+    }
+  ]
+}
